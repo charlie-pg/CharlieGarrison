@@ -1,6 +1,51 @@
 Video 3 — Investment Committee Presentation
 https://youtu.be/XSJdolzt1Ps
+YouTube duration: 5:15
+Source: YouTube automatic captions, corrected by Charlie for terminology, spelling, and readability.
 
-Open the unlisted video on YouTube, expand the description with …more, and select Show transcript. Charlie manually confirmed that the transcript is accessible.
+On YouTube, expand the video description with …more and select Show transcript.
 
-This file is an access guide. Use the YouTube text to prepare the corrected plain-text transcript for Brightspace.
+Corrected transcript
+
+0:00 — Hello, this is Charlie Garrison, and today I'll be presenting my investment recommendation using the portfolio management application I developed for
+0:08 — Project 2. I used ChatGPT for guidance and OpenAI Codex to help build and test this application.
+0:15 — The analysis and final decisions are all my own thinking, and again, this is strictly for educational purposes and is
+0:22 — not investment advice. So my recommendation is to move forward with testing the constrained portfolio in a paper account before committing any actual money.
+0:33 — As you can see here in my portfolio policy, for this scenario, the client is a 25-year-old
+0:42 — investor with a 30-year retirement horizon. And as you can see on the left sidebar on my application, the portfolio must
+0:52 — contain at least 5% in cash, and it also cannot have more than 10% exposure to any individual company or involve
+1:01 — borrowing or short selling as well. I also introduced a proposed volatility limit of 15%, as you can see here, and an
+1:10 — expected return hurdle of 6.5% for the constrained portfolio, as you can see here.
+1:18 — And now, as you can see under my portfolio comparison, there are three different investment strategies. The first is the equal-weight portfolio, which has an expected return of 3.22%.
+1:30 — The inverse-volatility portfolio has an expected return of 3.33%.
+1:37 — Neither of these portfolios meets the minimum cash requirement. And the third portfolio
+1:45 — here is the constrained portfolio, which has a much higher expected return at 6.56% and an estimated volatility of 6.02%.
+1:57 — If I move down here to the constrained portfolio, we can see what it actually is made up of here in ETFs. So we can
+2:05 — see that it allocates 50% to BIL, 40% to VT, and the remaining 10% is held in cash.
+2:16 — While this portfolio meets the cash requirement and proposed volatility limit, I still can't verify the single-
+2:23 — company exposure here, as you can see. And if I close this and move down here,
+2:31 — you can see my strategic benchmark as a portfolio consisting of 60% in VT and
+2:38 — 40% in BIL. So this benchmark had a historical annualized return of 8.57% and an annualized volatility of 8.99%.
+2:51 — So this benchmark is useful because it's a good reference point when evaluating the risk and return of my recommended portfolio.
+3:01 — And you can also see here, I included the 10-year Treasury yield as a market signal. And if I open
+3:09 — this data card here, it's pretty cool because you can actually see where the information came from and when it was first available as well. So
+3:17 — this is great because it helps ensure that I'm not using information that wouldn't have been known at the time of the decision.
+3:25 — So you can see everything is verified here. And if I close this and move down to stress testing, before
+3:33 — recommending this portfolio, I wanted to understand how sensitive the allocation was to changes in my
+3:40 — assumptions. So a big one here, and one of the biggest concerns, is that shortening the historical estimation
+3:47 — window to 36 months results in a 30-percentage-point change in the BIL allocation.
+3:56 — So this makes me less confident in committing to the original allocation.
+4:01 — And as you can see down here, I tested higher trading costs and a combination of
+4:07 — adverse market conditions. So we can see that these scenarios affect the recommended allocations as well. So
+4:15 — these results are a major reason why I'm recommending a paper account rather than immediately investing actual money.
+4:23 — Based on these results, my recommendation again is to begin with a paper account using the reference allocation that I showed earlier, which
+4:31 — was 50% in BIL, 40% in VT, and then the remaining 10% in cash. At this stage, I
+4:39 — would recommend investing 0% of the client's actual funds. And before moving forward with real money, I would need to verify the underlying company exposures
+4:47 — and confirm that the proposed risk level is an appropriate one for the client.
+4:52 — Going forward, I would monitor the cash allocation to make sure it stays above the 5% minimum that I have, and I'd also monitor the 10% single-company exposure
+5:01 — limit that I also set, as well as the proposed 15% volatility limit. If any of these requirements are violated or
+5:08 — remain unverified, I would hold off on investing.
+
+Clarification from Charlie
+
+The statement at 3:25 about verification refers to the Treasury signal data card, not the entire portfolio mandate. Single-company exposure remains unverified, as explicitly stated elsewhere in the presentation.
