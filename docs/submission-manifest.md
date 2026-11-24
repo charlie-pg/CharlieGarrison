@@ -12,8 +12,8 @@
 | Validation, AI use and Locked Changed-Input Record | [validation-and-ai-use.md](https://github.com/charlie-pg/CharlieGarrison/blob/main/docs/validation-and-ai-use.md) |
 | Video 1 | [Research Evolution and AI Use](https://youtu.be/sOMS8xRfUgI) · YouTube, Unlisted · **3:10** (limit 3:00) |
 | Transcript 1 | [Corrected transcript](https://github.com/charlie-pg/CharlieGarrison/blob/main/docs/transcript-video-1.txt) |
-| Video 2 | [Code Walkthrough and Validation](https://youtu.be/5AP02jkIsaI) · YouTube, Unlisted · Limit 5:00 |
-| Transcript 2 | [Access instructions](https://github.com/charlie-pg/CharlieGarrison/blob/main/docs/transcript-video-2.txt) |
+| Video 2 | [Code Walkthrough and Validation](https://youtu.be/5AP02jkIsaI) · YouTube, Unlisted · **4:50** (limit 5:00) |
+| Transcript 2 | [Corrected transcript](https://github.com/charlie-pg/CharlieGarrison/blob/main/docs/transcript-video-2.txt) |
 | Video 3 | [Investment Committee Presentation](https://youtu.be/XSJdolzt1Ps) · YouTube, Unlisted · Limit 5:00 |
 | Transcript 3 | [Access instructions](https://github.com/charlie-pg/CharlieGarrison/blob/main/docs/transcript-video-3.txt) |
 | Optional deployment | Local Streamlit app |
@@ -21,14 +21,14 @@
 
 ## Transcript access
 
-Open each video on YouTube, expand its description with **…more**, then select **Show transcript**. The transcript panel shows text and timestamps. Charlie manually confirmed transcript access for all three unlisted videos. The repository includes the corrected Video 1 transcript and access instructions for Videos 2 and 3. Attach corrected copies for Videos 2 and 3 in Brightspace.
+Open each video on YouTube, expand its description with **…more**, then select **Show transcript**. The transcript panel shows text and timestamps. Charlie manually confirmed transcript access for all three unlisted videos. The repository includes corrected transcripts for Videos 1 and 2 and access instructions for Video 3. Attach the corrected Video 3 transcript in Brightspace.
 
 ## Video evidence index
 
 | Video | Evidence to index in Brightspace | Runtime and timestamps |
 |---|---|---|
 | 1 | Disclosure, ownership and educational purpose (0:00–0:24); initial objective and mandate gaps (0:24–0:47); locked prediction and result check (0:47–1:28); AI-assisted changes and app demo (1:28–1:59); assisted peer run (1:59–2:08); stresses and data provenance (2:08–2:32); paper pilot and issuer gap (2:32–2:49); takeaway (2:49–3:05) | 3:10 |
-| 2 | Opening disclosure, code and data flow, reproduction, validation and limitation | Add from recording |
+| 2 | Disclosure, ownership and educational purpose (0:00–0:26); setup and dependencies (0:26–0:47); architecture and UI (0:47–1:04); app output and mandate checks (1:04–1:34); financial logic (1:34–1:59); portfolio strategies (1:59–2:27); return estimates and source data (2:27–2:57); automated tests and validation (2:57–3:38); live stresses and allocation sensitivity (3:38–4:10); unverified issuer exposure (4:10–4:28); assisted peer run and installation limitation (4:28–4:36); transparency takeaway (4:36–4:49) | 4:50 |
 | 3 | Opening disclosure and live app, recommendation, risks and stop conditions, committee ask | Add from recording |
 
 ## Brightspace checklist
