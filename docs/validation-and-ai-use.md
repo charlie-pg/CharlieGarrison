@@ -1,6 +1,6 @@
 # Validation and AI use
 
-OpenAI Codex assisted with auditing Lab 13–20, implementing the Streamlit extension, retrieving and checking the official ALFRED vintage, writing tests, and drafting the documentation. Charlie Garrison owns the analysis and decision. The checks below identify what was executed and what remains to be validated.
+Charlie reported using ChatGPT for project guidance in Video 1. OpenAI Codex assisted with auditing Lab 13–20, implementing the Streamlit extension, retrieving and checking the official ALFRED vintage, writing tests, and drafting the documentation. Charlie Garrison owns the analysis and decision. The checks below identify what was executed and what remains to be validated.
 
 ## Locked Changed-Input Record
 

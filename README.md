@@ -1,6 +1,6 @@
 # FIN 43900 Project 2 — Retirement Portfolio Decision
 
-OpenAI Codex assisted with the repository audit, Python and Streamlit changes, data checks, automated tests and draft documentation. The analysis and investment decision are mine. This project is for education and is not investment advice. See [validation and AI use](docs/validation-and-ai-use.md).
+I used ChatGPT for project guidance. OpenAI Codex assisted with the repository audit, Python and Streamlit changes, data checks, automated tests and draft documentation. The analysis and investment decision are mine. This project is for education and is not investment advice. See [validation and AI use](docs/validation-and-ai-use.md).
 
 **PILOT in the app only, with 0% funded.** This project evaluates a 30-year retirement strategy for a 25-year-old investor. The default portfolio satisfies the explicit cash floor and the proposed volatility limit. Issuer exposure remains unverified and the client’s numerical risk tolerance is unconfirmed. The committee can review the model and evidence in the app. See the [decision memo](docs/decision-memo.md) and [executed output](docs/executed-output.md).
 

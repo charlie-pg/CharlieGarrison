@@ -1,6 +1,6 @@
 # Investment committee memo
 
-OpenAI Codex assisted with the repository audit, code, data checks, tests and drafting. The analysis and investment decision are mine. This project is for education and is not investment advice. See the [validation and AI-use record](validation-and-ai-use.md).
+I used ChatGPT for project guidance. OpenAI Codex assisted with the repository audit, code, data checks, tests and drafting. The analysis and investment decision are mine. This project is for education and is not investment advice. See the [validation and AI-use record](validation-and-ai-use.md).
 
 **PILOT the decision process in a paper account. Approve 0% funded allocation.** The investor is 25 and saving for retirement over 30 years. The committee is asked to approve a paper pilot and review issuer evidence and the client’s risk tolerance before considering funding.
 

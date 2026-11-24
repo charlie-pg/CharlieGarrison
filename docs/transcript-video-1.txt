@@ -1,6 +1,33 @@
 Video 1 — Research Evolution and AI Use
 https://youtu.be/sOMS8xRfUgI
+YouTube duration: 3:10
+Source: YouTube automatic captions, corrected by Charlie for terminology, spelling, and readability.
 
-Open the unlisted video on YouTube, expand the description with …more, and select Show transcript. Charlie manually confirmed that the transcript is accessible.
+On YouTube, expand the video description with …more and select Show transcript.
 
-This file is an access guide. Use the YouTube text to prepare the corrected plain-text transcript for Brightspace.
+Corrected transcript
+
+0:00 — I'm Charlie Garrison, and this is my second project for AI Finance Applications. For this project, I used
+0:06 — ChatGPT for guidance and OpenAI Codex to help me build, test, and improve my application. The analysis and final
+0:15 — decisions are all my own thinking, and this is completely for educational purposes, not investment advice. So going into this project, I really wanted
+0:24 — to build on my portfolio app that I created in Lab 15. My initial goal was to develop a retirement portfolio for a
+0:31 — younger investor with a 30-year investment horizon. One of the biggest problems that I ran into with my original app was that it didn't fully
+0:39 — account for the client's requirements, specifically the minimum cash allocation and the maximum exposure to a single company.
+0:47 — One interesting thing I learned came from my experiment in Lab 20. So before running the test, I predicted that increasing the minimum reserve
+0:55 — requirement from 3% to 5% would lower the expected return. So I committed that prediction to GitHub before running the
+1:02 — experiment. However, the results actually stayed the same, as the expected return was 6.91% and the volatility was 6.04%.
+1:13 — When I checked the results, I saw that the portfolio already had 60% in reserve-eligible assets, which was well
+1:20 — above both requirements. So increasing the minimum didn't actually affect the allocation at all.
+1:28 — Moving on to my app, I used AI to help improve my application by adding three different portfolio strategies, more
+1:36 — detailed mandate checks, stress testing, and historical Treasury yield data. As you can see here, I can now compare
+1:42 — equal weight, inverse volatility, and my constrained portfolio all side by side.
+1:49 — And if I click constrained here, I can actually see the individual allocations and which client requirements the portfolio passes or fails.
+1:59 — A lot of the foundation came from our previous labs. I also had one of my classmates, Max, run an earlier version of the app, and he was able to get it
+2:08 — working with a little help from me as well. If I move down here, I can also
+2:15 — see how the portfolio responds to changes in expected returns, historical time periods, trading costs, and
+2:23 — constraints. I can also view the actual source behind the Treasury yield data here in this data card as well.
+2:32 — And so ultimately, I decided to recommend testing the strategy in a paper account rather than investing actual money. Even
+2:41 — though my constrained portfolio meets the cash requirements and proposed volatility limit, I still can't fully verify the single-company exposure
+2:49 — requirement, which is why I have this warning here at the bottom. My biggest takeaway from this project is that just because a portfolio looks good
+2:57 — mathematically doesn't necessarily mean it's ready to invest in. You also need to make sure your data is reliable and that the portfolio actually meets the
+3:05 — client's requirements. [Automatic transcript ends.]
