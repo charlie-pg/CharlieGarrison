@@ -1,1 +1,6 @@
-Video 2 transcript pending. Replace with the corrected transcript after recording.
+Video 2 — Code Walkthrough and Validation
+https://youtu.be/5AP02jkIsaI
+
+Open the unlisted video on YouTube, expand the description with …more, and select Show transcript. Charlie manually confirmed that the transcript is accessible.
+
+This file is an access guide. Use the YouTube text to prepare the corrected plain-text transcript for Brightspace.

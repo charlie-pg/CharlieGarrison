@@ -1,6 +1,6 @@
 # Validation and AI use
 
-OpenAI Codex assisted with auditing Lab 13–20, implementing the Streamlit extension, retrieving and checking the official ALFRED vintage, writing tests, and drafting the documentation. Charlie Garrison owns the analysis and decision. Student review and the independently checked AI output for Video 1 are pending. The checks below identify what was executed and what remains to be validated.
+OpenAI Codex assisted with auditing Lab 13–20, implementing the Streamlit extension, retrieving and checking the official ALFRED vintage, writing tests, and drafting the documentation. Charlie Garrison owns the analysis and decision. The checks below identify what was executed and what remains to be validated.
 
 ## Locked Changed-Input Record
 
@@ -39,4 +39,6 @@ On November 20, 2026, all 12 Project 2 tests, six Lab 18 tests and 16 Lab 19 tes
 
 Run `python -m unittest -v test_project2 test_project2_app` with the pinned environment. The tests cover the Lab 14 equal-weight calculation, Lab 16 funnel and signals, Lab 17 saved signal and date guard, adjusted-price file validation, 5% cash and 10% shared issuer boundaries, incomplete exposures, one-way cost math, infeasibility, decision stops and the Streamlit default and stress displays. See [executed output](executed-output.md) for the measured four-factor stress and combined case. For an admissible funded pilot, verify issuer sources and confirm the client’s numerical risk tolerance and rerun the stress suite.
 
-Candidate AI-output check for student review. Codex flagged that the Lab 15 stability claim was not reproducible under the documented settings. The validation here reran the historical Git blobs. Independently rerun the reference and short window yourself, then record what you accepted, qualified or rejected. This is a suggested check, not a completed student attestation.
+## Material AI-use disposition
+
+On November 20, 2026, OpenAI Codex flagged that the original Lab 15 stability claim did not reproduce under the documented settings. The audit qualified that claim by rerunning both windows using the historical Git blobs and preserving the original lab result alongside the measured replay. The underlying cause remains unresolved. The exact Codex model/version was not captured in the audit record. [Video 1 — Research Evolution and AI Use](https://youtu.be/sOMS8xRfUgI)
