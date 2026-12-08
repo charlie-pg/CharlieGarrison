@@ -1,0 +1,54 @@
+{
+  "decision_date": "2026-09-30",
+  "snapshot_retrieved": "2026-12-08",
+  "sources": {
+    "FY25": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+    "Q2": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000081/lly-20260630.htm",
+    "GUIDANCE": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000077/q226lillysalesandearningsp.htm",
+    "CLOSE": "https://stockanalysis.com/stocks/lly/history/",
+    "ERP": "https://pages.stern.nyu.edu/~adamodar/pdfiles/country/val2dayEurope2026.pdf#page=46"
+  },
+  "historical": {
+    "date": "2025-12-31",
+    "revenue": 65179,
+    "ppe": 24675,
+    "capex": 7841,
+    "rd": 13337,
+    "working_assets": [17760, 2395, 13744, 14315, 147],
+    "working_liabilities": [5379, 2375, 17382, 8457]
+  },
+  "bridge": {
+    "balance_date": "2026-06-30",
+    "share_date": "2026-08-03",
+    "cash": 8950,
+    "current_debt": 7050,
+    "long_debt": 47858,
+    "debt_fair_value": 51835,
+    "cover_shares": 941.357065,
+    "trust_shares_at_fy25": 50,
+    "q2_basic_eps_shares": 892.4,
+    "q2_diluted_eps_shares": 893.7
+  },
+  "market_close": 1157.08,
+  "wacc_assumptions": {
+    "erp": 0.0423,
+    "beta": 1.0,
+    "debt_cost": 0.05,
+    "tax": 0.198
+  },
+  "forecast_assumptions": {
+    "depreciation_rate": 0.081,
+    "sga_to_gross_profit": 0.205,
+    "terminal_growth": 0.025,
+    "first_year_fraction": 0.25,
+    "scenarios": {
+      "base": {"first_revenue": 86000, "growth": [0.20, 0.15, 0.12, 0.10], "gross_margin": 0.83},
+      "downside": {"first_revenue": 85000, "growth": [0.15, 0.10, 0.07, 0.05], "gross_margin": 0.81}
+    }
+  },
+  "evidence": {
+    "E1": {"source": "GUIDANCE", "risk": "pricing", "summary": "Lilly reported strong Q2 volume growth alongside lower realized prices and guided to FY2026 revenue of $85–87 billion."},
+    "E2": {"source": "Q2", "risk": "concentration", "summary": "Q2 MD&A describes strong demand for Mounjaro and Zepbound alongside pricing pressure, including reductions in cash-pay prices for Zepbound."},
+    "E3": {"source": "Q2", "risk": "execution", "summary": "Lilly reported higher capital spending in the first half and discussed expansion of manufacturing capacity and execution risks."}
+  }
+}
