@@ -1,7 +1,7 @@
 """Streamlit entry point. Run with the repository root as the working directory."""
 import json
 import sys
-from datetime import date, datetime, timezone
+from datetime import date
 from pathlib import Path
 
 import streamlit as st
@@ -13,7 +13,7 @@ sys.path.insert(0, str(CAPSTONE))
 
 from project2 import benchmark_metrics, load_prices, read_signal
 from decision import PROPOSED, START, action, assess, covariance_for_prices, validate_holdings
-from scenario_review import suggest, validate_review
+from scenario_review import request_review, validate_review
 from valuation import dcf, discount_rate, forecast
 
 inputs = json.loads((CAPSTONE / "data/inputs.json").read_text())
@@ -90,25 +90,21 @@ with review_tab:
         st.markdown(f"**{item} · {details['risk']}** · {details['summary']} "
                     f"[Source]({inputs['sources'][details['source']]})")
     if st.button("Request Purdue GenAI Studio review"):
-        st.session_state.pop("ai_review", None)
-        st.session_state.pop("ai_original", None)
         st.session_state.pop("accepted_ai", None)
-        st.session_state.pop("ai_error", None)
-        try:
-            with st.spinner("Requesting a Purdue review…"):
-                model, raw = suggest(evidence, scenarios)
-            st.session_state["ai_original"] = {"model": model, "response": raw,
-                                               "timestamp_utc": datetime.now(timezone.utc).isoformat()}
-            st.session_state["ai_review"] = validate_review(json.loads(raw), evidence, scenarios)
-        except ValueError as error:
-            st.session_state["ai_error"] = str(error)
-    if ai_error := st.session_state.get("ai_error"):
+        with st.spinner("Requesting a Purdue review…"):
+            result, attempts, error = request_review(evidence, scenarios)
+        st.session_state.update(ai_review=result, ai_attempts=attempts, ai_error=error)
+    ai_error = st.session_state.get("ai_error")
+    if ai_error:
         st.warning(f"Purdue review unavailable or rejected. {ai_error}")
-    original = st.session_state.get("ai_original")
+    attempts = st.session_state.get("ai_attempts", [])
+    original = attempts[0] if attempts else None
     ai_review = st.session_state.get("ai_review")
-    if original:
-        with st.expander("Original Purdue response"):
-            st.code(original["response"], language="json")
+    for number, attempt in enumerate(attempts, start=1):
+        with st.expander(f"Purdue response · attempt {number}"):
+            st.code(attempt["response"], language="json")
+            if attempt["validation_error"]:
+                st.caption(attempt["validation_error"])
     mode = st.radio("Decision input", ["No review", "Purdue review", "Manual review"])
     review = None
     correction = ""
@@ -191,7 +187,7 @@ with decision_card:
 
 if original or review or ai_error:
     review_tab.download_button("Download review evidence", json.dumps({
-        "case_date": cutoff.isoformat(), "original_purdue": original, "mode": mode,
+        "case_date": cutoff.isoformat(), "original_purdue": original, "purdue_attempts": attempts, "mode": mode,
         "accepted_review": review, "correction_or_rejection": correction, "purdue_error": ai_error,
         "base_upside": upside, "minimum_upside": upside_min, "maximum_lilly_loss": loss_limit,
         "scenario_per_share": selected_value, "proposed_loss_lower": proposed["loss_lower"],

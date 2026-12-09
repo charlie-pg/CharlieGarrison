@@ -1,0 +1,48 @@
+{
+  "case_date": "2026-09-30",
+  "original_purdue": {
+    "model": "gemma4:26b-a4b",
+    "response": "{\"rationale\": \"The downside scenario is selected because pricing pressures and product concentration pose risks to future revenue and margins.\", \"scenario\": \"downside\", \"citations\": [{\"risk\": \"pricing\", \"evidence\": \"E1\"}, {\"risk\": \"concentration\", \"evidence\": \"E2\"}]}",
+    "timestamp_utc": "2026-12-09T00:45:13.967770+00:00",
+    "validation_error": null
+  },
+  "purdue_attempts": [
+    {
+      "model": "gemma4:26b-a4b",
+      "response": "{\"rationale\": \"The downside scenario is selected because pricing pressures and product concentration pose risks to future revenue and margins.\", \"scenario\": \"downside\", \"citations\": [{\"risk\": \"pricing\", \"evidence\": \"E1\"}, {\"risk\": \"concentration\", \"evidence\": \"E2\"}]}",
+      "timestamp_utc": "2026-12-09T00:45:13.967770+00:00",
+      "validation_error": null
+    }
+  ],
+  "mode": "Purdue review",
+  "accepted_review": {
+    "rationale": "The downside scenario is selected because pricing pressures and product concentration pose risks to future revenue and margins.",
+    "scenario": "downside",
+    "citations": [
+      {
+        "risk": "pricing",
+        "evidence": "E1"
+      },
+      {
+        "risk": "concentration",
+        "evidence": "E2"
+      }
+    ]
+  },
+  "correction_or_rejection": "",
+  "purdue_error": null,
+  "base_upside": -0.5606949046185088,
+  "minimum_upside": 0.15,
+  "maximum_lilly_loss": 0.02,
+  "scenario_per_share": 420.2930680077493,
+  "proposed_loss_lower": 0.031838201852605295,
+  "proposed_loss_upper": 0.5730876333468954,
+  "proposed_checks": {
+    "Long only and fully invested": "PASS",
+    "Explicit cash": "PASS",
+    "Single-company exposure": "UNVERIFIED",
+    "Annualized volatility (analyst assumption)": "PASS",
+    "Lilly scenario loss contribution": "FAIL"
+  },
+  "demonstration_result": "Defer"
+}
