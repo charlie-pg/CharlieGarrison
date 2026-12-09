@@ -47,3 +47,20 @@ Charlie observed the Lilly loss contribution gate change from **UNVERIFIED** bef
 The user previously reported a live reply with evidence descriptions in place of IDs. That reply was rejected. The development correction added explicit IDs and an example to the prompt, constrained the request with Purdue’s structured output schema, and allowed one citation-only retry. The earlier raw reply is absent from this export. The preserved run succeeded on the first attempt. No manual correction was entered for the accepted response. The tests reproduce the description-instead-of-ID failure with a synthetic fixture and verify that the retry preserves both replies.
 
 All 20 capstone tests passed after the TLS, parser and citation changes, including Streamlit tests for the manual review and Purdue retry flows. The live run above supplies authenticated evidence separately from those tests. The designated human AI-off prediction and changed-input experiment remain pending. The demonstration output is separate from the final investment committee recommendation and the approve/revise/defer/reject system-use assessment.
+## Locked Changed-Input Record
+December 9th, 2026 4:40PM EST
+c736235
+Maximum Lilly loss contibution changes from 2% to 4%
+Increasing the risk limit allows for a portfolio to have more room or take on riskier investments, which results in an increase in estimated potential loss. However, for a fixed risk limit. The higher the estimated potential loss is, the closer that portfolio is to exceeding the risk limit.
+The risk gate status will fail if the potential loss exceeds the risk limit. And even if the potential loss is higher as long as it stays within the risk limit then it will pass the risk rule.
+I think changing the risk limit could change the overall recommendation. The overall recommendation will be to defer if the risk rule fails when the potential loss exceeds the risk limit.
+After changing the risk limit from 2% to 4%, I expect the risk gate to pass because the estimated minimum Lilly-specific portfolio loss is 3.18%, which exceeds 2% but is within 4%.
+I expect the overall investment recommendation to change from defer to buy because the new risk gate of 4% passes and there is more room to invest in a riskier stock like Lilly.
+Proposed Lilly allocation: 5%
+- Minimum valuation upside: 15%
+- Minimum cash allocation: 5%
+- Maximum single-company exposure: 10%
+- Maximum portfolio volatility: 15%
+- Selected scenario: Downside
+- Issuer holdings uploaded: None
+- Same manual review and rationale in both runs
