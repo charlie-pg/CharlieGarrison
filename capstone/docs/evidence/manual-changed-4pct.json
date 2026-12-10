@@ -1,0 +1,32 @@
+{
+  "case_date": "2026-09-30",
+  "original_purdue": null,
+  "purdue_attempts": [],
+  "mode": "Manual review",
+  "accepted_review": {
+    "scenario": "downside",
+    "citations": [
+      {
+        "risk": "concentration",
+        "evidence": "E2"
+      }
+    ],
+    "rationale": "I think Lilly could face financial difficulties or perform worse than expected because based on my supporting evidence I discovered that the pharmaceutical industry has intense competition which is affecting Eli Lily's product pipeline. While Zepbound and Moujaro are having steady increases in demand, there are still significant costs in developing these medicines and uncertainties in the pharmaceutical research and development process. "
+  },
+  "correction_or_rejection": "",
+  "purdue_error": null,
+  "base_upside": -0.5606949046185088,
+  "minimum_upside": 0.15,
+  "maximum_lilly_loss": 0.04,
+  "scenario_per_share": 420.2930680077493,
+  "proposed_loss_lower": 0.031838201852605295,
+  "proposed_loss_upper": 0.5730876333468954,
+  "proposed_checks": {
+    "Long only and fully invested": "PASS",
+    "Explicit cash": "PASS",
+    "Single-company exposure": "UNVERIFIED",
+    "Annualized volatility (analyst assumption)": "PASS",
+    "Lilly scenario loss contribution": "UNVERIFIED"
+  },
+  "demonstration_result": "Defer"
+}

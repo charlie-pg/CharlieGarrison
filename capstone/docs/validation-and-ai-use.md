@@ -46,7 +46,7 @@ Charlie observed the Lilly loss contribution gate change from **UNVERIFIED** bef
 
 The user previously reported a live reply with evidence descriptions in place of IDs. That reply was rejected. The development correction added explicit IDs and an example to the prompt, constrained the request with Purdue’s structured output schema, and allowed one citation-only retry. The earlier raw reply is absent from this export. The preserved run succeeded on the first attempt. No manual correction was entered for the accepted response. The tests reproduce the description-instead-of-ID failure with a synthetic fixture and verify that the retry preserves both replies.
 
-All 20 capstone tests passed after the TLS, parser and citation changes, including Streamlit tests for the manual review and Purdue retry flows. The live run above supplies authenticated evidence separately from those tests. The designated human AI-off prediction and changed-input experiment remain pending. The demonstration output is separate from the final investment committee recommendation and the approve/revise/defer/reject system-use assessment.
+All 20 capstone tests passed after the TLS, parser and citation changes, including Streamlit tests for the manual review and Purdue retry flows. The live run above supplies authenticated evidence separately from those tests. The demonstration output is separate from the final investment committee recommendation and the approve/revise/defer/reject system-use assessment.
 ## Locked Changed-Input Record
 December 9th, 2026 4:40PM EST
 c736235
@@ -64,3 +64,32 @@ Proposed Lilly allocation: 5%
 - Selected scenario: Downside
 - Issuer holdings uploaded: None
 - Same manual review and rationale in both runs
+
+## Locked Experiment Results
+
+I don't think the numerical loss contribution changed. The risk gate status changed because, at the baseline risk limit of 2%, the Lilly scenario loss contribution said FAIL, while at the 4% risk limit, it said UNVERIFIED. The overall recommendation to Defer stayed the same. These results did not match my predictions because I thought the 4% risk limit would change the risk gate status to PASS and change the overall recommendation to Buy, neither of which occurred.
+I think the risk gate status became unverified because the application states that the evidence review is incomplete. Therefore, it cannot fully verify whether the investment meets the risk limit. I also believe that the overall recommendation remained Defer because there were unresolved problems in the portfolio, such as the single-company exposure being unverified and the base valuation upside being below the minimum. While the risk limit increased, it still wasn't enough to change the overall investment recommendation because other areas remained unresolved.
+
+### Evidence and reconciliation
+
+Charlie Garrison operated Streamlit on December 9, 2026, using the September 30 demonstration and the same manual Downside review citing E2 in both runs. Both exports record Manual review mode and an empty Purdue attempt history. The app revision was `c736235`. The [prediction commit](https://github.com/charlie-pg/CharlieGarrison/commit/41143f4be01001f688c1967f80c0917f33d6bcbd) is timestamped December 9, 2026 at 4:41:11 p.m. EST. Charlie reported pushing it to GitHub before execution.
+
+| Recorded output | Baseline | Changed input |
+|---|---:|---:|
+| Maximum Lilly portfolio loss contribution | 2.00% | 4.00% |
+| Selected downside value | $420.29 per share | $420.29 per share |
+| Proposed Lilly loss contribution bounds | 3.18%–57.31% of NAV | 3.18%–57.31% of NAV |
+| Proposed Lilly loss gate | **FAIL** | **UNVERIFIED** |
+| Single-company exposure | **UNVERIFIED** | **UNVERIFIED** |
+| Base valuation upside vs. minimum | −56.1% vs. +15.0% | −56.1% vs. +15.0% |
+| Demonstration action | **Defer** | **Defer** |
+
+The JSON exports differ only in the entered limit and resulting Lilly loss status. Changing the policy threshold leaves the valuation and exposure inputs fixed, so the numerical bounds are identical. At 2.00% the known direct-position loss exceeds the limit. At 4.00% the known loss is below the limit, but the upper bound exceeds it because 85% of proposed NAV lacks issuer look-through. The 57.31% figure is a conservative bound that assigns all unmapped NAV to Lilly. The gate became **UNVERIFIED**, while the prediction expected **PASS**. Incomplete portfolio evidence, unverified single-company exposure and insufficient base valuation upside kept the action at **Defer**. The prediction expected **Buy**.
+
+- [Manual Downside review screenshot](evidence/manual-review.png)
+- [2% baseline screenshot](evidence/baseline-2pct.png) and [original JSON](evidence/manual-baseline-2pct.json)
+- [4% changed-input screenshot](evidence/changed-4pct.png) and [original JSON](evidence/manual-changed-4pct.json)
+
+### AI assistance disclosure
+
+ChatGPT helped clarify the assignment instructions, baseline figures and experiment setup, including the input to change. Charlie wrote his own locked prediction and observations and operated the application using the same manual review in both runs. After the run, ChatGPT helped interpret the results, clarify the grammar and wording of the supporting documentation, and check the preserved evidence against the application logic. The original prediction and Charlie's observation paragraphs above are retained verbatim.
