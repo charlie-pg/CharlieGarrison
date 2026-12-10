@@ -1,6 +1,10 @@
 # Lilly allocation review
 
-The Streamlit app reviews a historical September 30, 2026 trade. The starting portfolio is 50% BIL, 40% VT and 10% explicit cash. The proposed trade shifts five percentage points from BIL to direct Lilly stock. The application reports the modeled investment action; the final committee and system-use recommendations are separate deliverables.
+I used ChatGPT to clarify project and experiment requirements, discuss the baseline and results, and help edit the written materials. Codex assisted with source research, implementation, testing, and drafting. The application uses Purdue GenAI Studio’s `gemma4:26b-a4b` to interpret qualitative evidence and suggest a scenario.
+
+I own the analysis and decisions. This project is for education and does not provide investment advice.
+
+The Streamlit app helps a lead analyst brief an investment committee on a historical September 30, 2026 trade. The starting portfolio is 50% BIL, 40% VT and 10% explicit cash. The proposed trade shifts five percentage points from BIL to direct Lilly stock. The application reports the modeled investment action; the final committee and system-use recommendations are separate deliverables.
 
 ## Run locally
 
@@ -14,7 +18,7 @@ python -B -m unittest discover -s capstone -p 'test_*.py' -v
 python -B -m streamlit run capstone/app.py --server.address 127.0.0.1
 ```
 
-Open the URL printed by Streamlit. After installation, the default case and manual review run offline. No holdings upload is required to see the evidence gaps. The original Project 1 and Project 2 files remain in place. This app imports portfolio math and Project 2's price, benchmark and signal functions, and reads the frozen ETF and Treasury data at the repository root.
+Open the URL printed by Streamlit. After installation, the default case and manual review run offline. No holdings upload is required to see the evidence gaps. From GitHub, clone the whole repository and open this README from `capstone/` while running commands from the repository root. This app imports portfolio math and Project 2's price, benchmark and signal functions, and reads the frozen ETF and Treasury data at the repository root.
 
 ## Review the scenario
 
@@ -35,3 +39,27 @@ The 5% cash floor excludes BIL. The single-company cap is 10%. The 15% annualize
 The adjustable 15% base-case upside threshold is a provisional margin for forecast and discount-rate error. The adjustable 2% portfolio downside budget is a provisional limit on exposure to one Lilly-specific scenario. It is a scenario loss contribution, not a probability or a portfolio drawdown estimate. Neither value is represented as client policy.
 
 Read the [input provenance and validation record](docs/validation-and-ai-use.md) for the historical data cutoff, accounting approximations and outstanding evidence.
+
+## Reproduce the visible result
+
+On a fresh launch, the September 30, 2026 demonstration should show **Defer**, a $508.31 base value, a $420.29 downside value, and 6.48% proposed annualized volatility. The issuer check should show **UNVERIFIED** with no holdings upload. The [recorded baseline](docs/evidence/baseline-2pct.png) shows the portfolio checks after the manual Downside review. For that reproduction, keep both thresholds at their defaults, select **Manual review**, choose **Downside** and **E2**, and enter the source-reviewed rationale in the [baseline export](docs/evidence/manual-baseline-2pct.json). Check your evidence, then confirm the manual review. Expect a **FAIL** at the 2.00% Lilly loss limit and an overall **Defer**. This reproduces the already completed baseline.
+
+## Repository map
+
+| Location | Role |
+|---|---|
+| `app.py` | Streamlit entry point and evidence download |
+| `valuation.py`, `decision.py` | Operating scenarios, DCF, portfolio exposures and decision gates |
+| `scenario_review.py` | Purdue request, citation validation and bounded retry |
+| `data/` | Dated valuation inputs and Lilly adjusted prices |
+| `../portfolio.py`, `../project2.py`, `../prices.csv`, `../data/` | Reused portfolio logic and frozen data |
+| `docs/` | Committee memo, validation record, evidence and submission manifest |
+
+`.env.example` lists the two variable names with empty values. The app reads environment variables from the launching shell. For an offline run, leave both unset. For a live run, use the hidden Terminal prompt above. Troubleshooting, source dates, WACC and share proxies, missing issuer coverage, and the locked experiment are recorded in the [validation record](docs/validation-and-ai-use.md).
+
+## Independent cold run
+
+1. Give a reviewer only the GitHub link and the revision to test. Ask them to clone it into a fresh folder and follow this README without coaching or a Purdue key.
+2. Ask them to record their OS, Python version, revision, commands, elapsed time and whether installation, tests, launch and manual baseline reproduction worked.
+3. Have them save a screenshot or export showing the dated result and report the first failure verbatim, if any. Record any fix and retest separately from the initial attempt.
+4. Add the actual record to `docs/validation-and-ai-use.md`. Independent reproduction is pending.
