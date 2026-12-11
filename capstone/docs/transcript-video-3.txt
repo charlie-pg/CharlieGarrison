@@ -1,0 +1,72 @@
+Video 3 — Investment committee presentation
+
+Opening disclosures and recommendations (0:02–0:50)
+
+0:02 Hello. Today I'll be presenting my investment recommendation regarding Eli Lilly and whether the committee should approve my integrated financial analysis
+0:11 system for decision use. Throughout this project, I used ChatGPT and Codex to assist with research, coding, debugging,
+0:19 and interpreting results. I also integrated Purdue GenAI Studio into my application as well. I am responsible
+0:27 for my final analysis and investment decisions. This project is for educational purposes only and is not
+0:35 financial advice. After completing my analysis, my recommendation is ultimately to defer the proposed
+0:42 investment in Eli Lilly and revise the system before approving it for investment decision use.
+
+Proposed allocation (0:50–1:17)
+
+0:50 To give a little more background on the investment decision, we're considering a 5% allocation
+0:58 within Eli Lilly, which is funded by reducing our position
+1:06 in the BIL asset. The goal is to determine whether this investment is attractive from a valuation perspective
+1:13 while also satisfying our portfolio restrictions.
+
+Valuation and operating risks (1:17–3:08)
+
+1:17 So, if we go to the Valuation tab, we can see that starting with Lilly's valuation, there's a significant difference between the company's
+1:25 reference market price and my estimated intrinsic value. As of September 30, 2026, Lilly's reference share price was
+1:35 approximately $1,157, as you can see here, while my base case valuation was approximately $58.
+1:45 Under the downside scenario, that valuation falls to approximately $420.
+1:53 Looking a little deeper into my valuation, if I click this, we can see that this section shows Lilly's
+2:01 projected financial performance from 2026 all the way to the year 2030.
+2:08 And it includes revenue, the depreciation, operating
+2:16 earnings, and free cash flow as well. As you can see here, approximately 80%
+2:23 of my base case enterprise value comes from the terminal growth.
+2:31 So this basically means that my valuation is heavily dependent on long-term assumptions, which is something that the committee should consider.
+2:41 And closing this, so while Lilly has experienced significant growth through products like Mounjaro and Zepbound, I
+2:50 believe that the company also faces meaningful risks related to pricing pressures and product concentration as well. Based on my model, the investment
+2:59 does not satisfy our minimum valuation upside requirement of 15% up here. And moving over to Portfolio,
+
+Portfolio checks and investment decision (3:08–4:08)
+
+3:08 Portfolio itself, there are some additional concerns as well. So the proposed investment increases estimated
+3:16 annualized portfolio volatility from approximately 6% to 6.5%.
+3:23 As you can see here, and while this remains within our volatility limit, there's other restrictions that are also
+3:30 more concerning. So under the downside scenario, the minimum estimated Lilly-specific contribution loss is about 3.18%,
+3:41 which exceeds our maximum acceptable limit of 2% here. Additionally, because I don't have complete issuer-level
+3:49 holdings information for the underlying funds, I cannot fully verify whether the proposed investment satisfies our single-
+3:56 company exposure valuation restriction.
+4:02 These concerns provide further support for deferring the investment.
+
+System decision and conditions for use (4:08–5:05)
+
+4:08 And so separate from the application itself, the committee also needs to
+4:17 determine whether the system is ready for decision use. So my recommendation is to actually revise the system because
+4:25 I believe that the application provides a useful framework for combining corporate valuation with portfolio risk analysis. However, there are still limitations that need to be addressed.
+4:36 To be specific, I would want to obtain dated issuer-level holdings information as well as further verify
+4:44 the valuation assumptions and review independent reproduction results before approving the system for actual investment decisions. Until then, I
+4:53 believe the system is better suited for research and paper-based investment analysis only.
+
+Committee ask and close (5:05–6:10 final supplied cue)
+
+5:05 And if I move here to my final decision memo. Basically, to summarize what I'm asking the committee to approve
+5:13 today, I recommend maintaining the current portfolio allocation and deferring the proposed 5% investment in
+5:21 Lilly. I also recommended authorizing further review and revision of the system without committing actual
+5:28 investment capital. I would reconsider the investment if updated valuation analysis demonstrated sufficient upside
+5:36 and the proposed allocation satisfied all of our portfolio restrictions.
+5:42 Ultimately, Lilly may be a strong company with significant growth potential, but that doesn't necessarily mean that it's
+5:52 valuable in terms of the specific portfolio. It doesn't necessarily make it an attractive investment at its
+5:59 current valuation or within the specific portfolio. So my final recommendation reflects both the
+6:06 financial results and the limitations of the available evidence that we have.
+6:10 Thank you for your time and consideration.
+
+Editorial discrepancy notes (not spoken)
+
+1:35 — The supplied wording says approximately $58 for the base case. The recorded base case in decision-memo.md is $508.31 per share. The supplied claim is preserved pending audio verification.
+2:23 — The supplied wording attributes approximately 80% of base-case enterprise value to “terminal growth.” The memo attributes 79.7% to terminal value. The percentage is consistent after rounding, but terminal growth is an input to terminal value. The supplied wording is preserved pending audio verification.
+3:56 — The supplied wording says “single-company exposure valuation restriction.” The app records a single-company exposure cap separately from the valuation upside requirement. The supplied wording is preserved pending audio verification.

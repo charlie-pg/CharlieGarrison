@@ -1,0 +1,101 @@
+Video 2 — Technical walkthrough and validation
+
+Editorial notes
+The timestamps are from the supplied transcript. Audio and exact runtime have not been verified. Numerical claims flagged below are retained as supplied, with verified figures identified separately.
+
+Opening and disclosures (0:00–0:32)
+
+0:00 Hello. In this video, I'll be providing a more technical overview of my capstone application, including how the different
+0:08 components work together and how I tested the system. Again, throughout this project, I utilized ChatGPT and Codex to assist with research, coding,
+0:16 debugging, and interpreting results. I also integrated Purdue's GenAI Studio into my application as well. I am
+0:24 responsible for the final analysis and investment decisions, and this application was developed for educational purposes only and is not
+0:32 financial advice.
+
+README, local setup, and manual review (0:32–1:26)
+
+0:32 Before getting into the application itself, I want to briefly explain how someone else could access and run my system. So here in
+0:41 my GitHub repository, I've included a README, which is basically instructions for someone that
+0:50 is looking to install the required dependencies and running the tests and launching the Streamlit application as well. As you can see, if you want
+0:58 to run it locally, you have to be using Python.
+1:01 And here are the inputs and where you should be able to run it. And so I've included basically the
+1:10 instructions for configuring the Purdue AI component, as well as the application and how it supports a manual
+1:17 scenario review as well. So users can still evaluate the system, even without an API key, which is very nice.
+
+Lilly valuation and Python implementation (1:26–2:39)
+
+1:26 And moving over to my actual application, the first major component here is Lilly's valuation. Here you can see
+1:35 the results of my discounted cash flow analysis, which evaluates Lilly under different financial scenarios. And so my
+1:44 base case scenario is approximately $58, as you can see here, compared to September 30 reference price, which is approximately $1,157.
+[1:44 numerical discrepancy: The supplied wording says $58. The app's recorded base case is $508.31. Audio verification is pending.]
+1:56 And this represents a negative valuation upside up here of approximately 56%,
+2:04 which falls below my minimum investment requirement of 15%, as you can see on the top left here. And
+2:13 if I switch over to my VS Code, basically behind the results is my valuation Python file here. And so
+2:22 this basically just handles the financial forecast as well as the discounted cash flow calculations as
+2:32 well. And this component builds upon my first project with updated financial inputs and valuation assumptions.
+
+Portfolio integration (2:39–4:00)
+
+2:39 Moving back to my application, if I click on Portfolio, you can see this is where the two components of my application really
+2:48 start to come together. And so the starting portfolio here, you can see, consists of 50% in BIL, 40% in VT, and
+2:58 then 10% in just cash. So the proposed portfolio reduces BIL by 5 percentage
+3:06 points. And so it goes from 50 to 45%,
+3:13 and in replace of that, that removing of 5% is an extra 5% in Lilly,
+3:22 or allocated to Lilly. And so this application then evaluates how this change affects portfolio volatility, the
+3:31 company exposure, as well as the scenario-specific loss, as you can see here. And it gives you three different
+3:40 options. It either passes it, fails it, or is unverified, which means it doesn't have enough information.
+3:48 So basically, this means that the corporate valuation directly influences the portfolio risk analysis rather than operating as a separate calculation.
+
+Scenario review and decision logic (4:00–5:07)
+
+4:00 Finally, moving over to the Scenario Review of my application, we can see
+4:08 that, as I discussed briefly in my last video, the application uses Purdue GenAI Studio
+4:16 to evaluate financial evidence and recommend a scenario. And once the response passes citation
+4:24 validation and the user verifies the supporting evidence, then the selected scenario can be used in the portfolio risk analysis. Moving back over to VS
+4:33 Code, if I go to my decision Python file, the application actually evaluates the
+4:41 financial results against the investment decision. So even if one requirement passes, the application will not recommend buying the Lilly stock
+4:50 if another material requirement remains unresolved. So it's smart enough to
+5:00 know not to accept because it takes the whole thing into consideration.
+
+Locked changed-input experiment (5:07–7:48)
+
+5:07 And moving back over to GitHub, in my validation and AI use,
+5:14 if I scroll down to my Locked Changed-Input Record. So
+5:23 basically, to test whether this decision logic worked as expected, I conducted this experiment where I
+5:31 committed my predictions to GitHub
+5:34 about what the change in my maximum Lilly
+5:42 portfolio loss contribution going from 2% to 4% would do. And my original results using the 2%
+5:52 risk limit, or I basically said that it would cause the risk gate to
+6:00 pass and change the recommendation to Buy. I thought that the 2% would be enough. And so I actually took
+[6:00 numerical discrepancy: The locked prediction expected the gate to pass at 4%. The 2% was the baseline limit. Audio verification is pending.]
+6:07 screenshots of what it looked like before and after. And so here are my original results using the 2% risk limit,
+6:14 as you can see in the top left here. And the minimum estimated Lilly-specific loss contribution was 3.8%, as you can
+[6:14 numerical discrepancy: The supplied wording says 3.8%. The baseline and changed-input exports both show a minimum of 3.18%. Audio verification is pending.]
+6:24 see here in the bottom right. So this basically caused the risk gate to
+6:31 fail, as you can see here in the bottom right: Fail.
+6:37 And so that was when it was at 2%, and then here
+6:45 was after. So after increasing the limit to 4%, as you can see in the top left now,
+6:53 the numeric loss contribution remained unchanged. However, the risk gate changed from Fail to Unverified
+7:02 rather than Pass. So my prediction was wrong. And I think the
+7:09 reasoning why it ended up being unverified was because the application did not have complete issuer-level
+7:16 holdings information, especially not enough to establish whether the portfolio fully satisfied the risk
+7:23 limit. So the overall recommendation also remained Defer, as you can see in both, it says Defer, because the other
+7:32 requirements, including valuation upside, were still unresolved. So this experiment, even though I ended up being incorrect, was useful because it
+7:40 helped me understand that changing a risk limit does not actually change the underlying financial risk.
+
+Automated tests and contradiction case (7:48–8:58)
+
+7:48 And moving back over to my GitHub,
+8:02 for my executed development checks, I basically conducted automated tests to evaluate the financial calculations and
+8:11 decision logic. So one particularly important test examined what would happen if Lilly had an attractive
+8:18 valuation but violated the maximum company exposure restriction. So even with a positive valuation upside of 20%,
+8:26 the test used an aggregated issuer exposure of 11%, which exceeded the 10%
+8:33 limit. So the application correctly deferred the investment, and this demonstrated that an attractive valuation cannot override the client's
+8:41 portfolio restriction, which is important because it's important not to overlook the restrictions even though
+8:49 the upside or valuation upside looks attractive. And moving back over to my application.
+
+Limitations and close (8:58–9:21 final supplied cue)
+
+8:58 Overall, these tests really helped me evaluate whether the different components of my application were working together as I intended. And
+9:05 while the system provides a structured approach to evaluating investment, there are still some limitations that I noticed that really need to be
+9:13 addressed before this can be actually used as an investment decision. So, in my final video, I'll present my
+9:21 recommendations and final recommendations for the system as well. Thank you for watching.

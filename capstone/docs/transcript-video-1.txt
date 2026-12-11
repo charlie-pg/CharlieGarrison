@@ -1,0 +1,77 @@
+Video 1 — How I built the capstone with AI
+
+Opening and disclosures (0:00–0:47)
+
+0:00 Hello, I'm Charlie, and this is my final capstone project. And for my project, I developed an integrated financial
+0:08 analysis system which focuses on the company Eli Lilly. My goal was to determine whether
+0:15 adding Lilly to an existing investment portfolio would be a reasonable financial decision. Throughout this
+0:22 project, I utilized ChatGPT and Codex to assist with research, coding, debugging, as well as interpreting results. I also
+0:31 integrated Purdue's GenAI Studio directly into my application. I am responsible for the final analysis and
+0:38 investment decisions, and this application was strictly developed for educational purposes and is not financial advice.
+
+Project 1 and Project 2 integration (0:38–1:31)
+
+0:38 First, to give a little
+0:47 background on how I developed this application. My capstone builds upon my previous two projects. And so in Project
+0:55 1, I mainly focused on valuing Eli Lilly as a company, which you can see here under the Valuation tab. Moving over to
+1:03 the Portfolio tab, in Project 2, I developed an investment management application which evaluated the
+1:10 portfolio allocations and risks, as you can see with the assets here and how they're allocated. And so
+1:18 for my capstone, I wanted to combine these two concepts because just because a company appears to be a good investment on its own doesn't
+1:27 necessarily mean that it's a good addition to an existing portfolio.
+
+Purdue scenario review and decision safeguards (1:31–2:41)
+
+1:31 Now, moving over to the Scenario Review here.
+1:35 One of the main ways I incorporated AI into my application was through scenario analysis. So the
+1:43 application here uses Purdue's GenAI Studio to review financial evidence and recommend a downside, base, or upside
+1:51 scenario. As you can see, it says Request Purdue GenAI Studio Review. And when you click that, it gives you one attempt, which is the response. And as
+2:00 you can see, the scenario it gave us was Downside. And you can also click I verified the evidence, which is E1,
+2:08 pricing, and E2, concentration, which I'll go into in just a second, and also have Purdue review it itself. And as you
+2:16 can see, it accepted the scenario Downside here.
+2:24 However, I didn't want AI to have complete control over the investment decision, and so the financial calculations and portfolio
+2:33 restrictions are all handled separately by the application itself. And so if I move over here to GitHub, you can see
+
+Checking the AI recommendation against original sources (2:41–4:02)
+
+2:41 that AI ultimately recommended the downside scenario. And they did this
+2:49 because of the pricing pressures and product concentration risks. Like I was saying, using the evidence from E1 and E2, which I'll show you in a
+2:58 second. And rather than just automatically accepting the AI's recommendation, I went directly into the original financial sources to verify
+3:07 its reasoning. And so the first source here, I can actually show you. When you click on E1 here, Source, it brings
+3:16 you to the second-quarter earnings release. And I found that although demand
+3:25 remained strong, the revenue growth was particularly offset by lower realized prices. And if I move over
+3:33 to E2 here, this was Lilly's quarterly 10-Q filing. And what I found
+3:40 here was that Mounjaro and Zepbound accounted for approximately 65% of Lilly's revenue, which is a huge portion,
+3:48 and during the first half of 2026. And so both these findings supported the AI's reasoning, which is
+3:56 why I accepted the downside scenario as a reasonable risk scenario to evaluate.
+
+AI citation failure and correction (4:02–4:42)
+
+4:02 Moving over to my Scenario Review, I'm going to be talking about one of
+4:10 the challenges that I encountered, was getting the AI to return information in the correct format. So during
+4:19 an earlier attempt, the AI returned evidence descriptions instead of the required evidence identifiers. And so
+4:26 the application ended up rejecting this response. With the help of Codex, though, I was able to improve the
+4:33 citation validation and implement a human verification step before a scenario can be accepted. And so
+
+Locked changed-input experiment (4:42–5:40)
+
+4:42 looking back on the development process, I think one of the biggest takeaways that I had was the importance of testing
+4:49 assumptions. So as you can see here, my validation and AI use, I ended up conducting a changed-input
+4:57 experiment where I increased the maximum Lilly loss contribution, which
+5:06 was originally at 2%, and I changed that to 4%. And so before doing that, I
+5:13 committed my prediction to GitHub, which was basically I was saying how I thought the change would
+5:22 affect the results. And so I operated the application myself, and I ended up
+5:30 realizing that my prediction did not match the actual results. But this was important because it demonstrated why independently testing the application is super important.
+
+Closing (5:40–5:55 final supplied cue)
+
+5:40 Ultimately, I believe AI can be a valuable tool for financial research and application development. However, it
+5:47 should support human judgment rather than replace it. So that's the approach that I've been trying to take throughout the capstone. In my next video, I'll go
+5:55 more technical about how the application actually works and validate its results. Thank you.
+
+Editorial notes (not spoken)
+
+1:43 — The supplied wording lists downside, base, and upside. The capstone's inputs define two scenarios, Base and Downside. The spoken claim is preserved.
+1:51 — The saved live review succeeded on attempt 1. The app can make a second attempt if citation validation fails.
+2:08–2:16 — The supplied wording credits Purdue with reviewing or accepting the scenario. Purdue suggested Downside, and the app validated the response before Charlie confirmed it after checking the sources. The supplied wording is preserved.
+3:40–3:48 — The approximately 65% figure agrees with the first-half 2026 Form 10-Q. Mounjaro and Zepbound totaled $27,693 million out of $42,773 million in worldwide revenue, or about 64.7%.
+Source: https://www.sec.gov/Archives/edgar/data/59478/000005947826000081/lly-20260630.htm

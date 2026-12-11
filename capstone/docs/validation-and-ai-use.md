@@ -93,3 +93,7 @@ The JSON exports differ only in the entered limit and resulting Lilly loss statu
 ### AI assistance disclosure
 
 ChatGPT helped clarify the assignment instructions, baseline figures and experiment setup, including the input to change. Charlie wrote his own locked prediction and observations and operated the application using the same manual review in both runs. After the run, ChatGPT helped interpret the results, clarify the grammar and wording of the supporting documentation, and check the preserved evidence against the application logic. The original prediction and Charlie's observation paragraphs above are retained verbatim.
+
+## Independent cold-run status
+
+As of December 10, 2026, the independent cold run is incomplete. The fresh developer installation, automated tests, and local launch documented above establish developer-side reproducibility. No independent reviewer record or cold-run output was available for the submission package.
